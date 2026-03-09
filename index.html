@@ -7,6 +7,8 @@
 <style> @-ms-viewport { width: device-width; } </style>
 <link rel="stylesheet" href="vendor/reset.min.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="custom.css">
+<!-- custom.CSSは一番下に入れる👆 -->
 </head>
 <body class="multiple-scenes ">
 
@@ -15,17 +17,41 @@
 <div id="sceneList">
   <ul class="scenes">
     
+   <li>
       <a href="javascript:void(0)" class="scene" data-id="0--1">
-        <li class="text">平和記念公園-1</li>
+        <div class="sceneCard">
+          <img class="sceneThumb" src="thumbs/0-.jpg" alt="平和記念公園-1">
+          <div class="sceneMeta">
+            <div class="sceneTitle">平和記念公園-1</div>
+            <div class="sceneSub">タップで移動</div>
+          </div>
+        </div>
       </a>
-    
+    </li>
+
+    <li>
       <a href="javascript:void(0)" class="scene" data-id="1--2">
-        <li class="text">平和記念公園-2</li>
+        <div class="sceneCard">
+          <img class="sceneThumb" src="thumbs/1-.jpg" alt="平和記念公園-1">
+          <div class="sceneMeta">
+            <div class="sceneTitle">平和記念公園-2</div>
+            <div class="sceneSub">タップで移動</div>
+          </div>
+        </div>
       </a>
-    
+    </li>
+
+    <li>
       <a href="javascript:void(0)" class="scene" data-id="2--3">
-        <li class="text">平和記念公園-3</li>
+        <div class="sceneCard">
+          <img class="sceneThumb" src="thumbs/2-.jpg" alt="平和記念公園-3">
+          <div class="sceneMeta">
+            <div class="sceneTitle">平和記念公園-3</div>
+            <div class="sceneSub">タップで移動</div>
+          </div>
+        </div>
       </a>
+    </li>
     
   </ul>
 </div>
@@ -74,6 +100,9 @@
 
 <script src="data.js"></script>
 <script src="index.js"></script>
+<script src="custom.js"></script>
+<!-- custom.jsは一番下に入れる👆 -->
+
 
 </body>
 </html>
