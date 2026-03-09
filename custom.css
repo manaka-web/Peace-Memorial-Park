@@ -178,7 +178,6 @@ body:not(.mobile) #sceneList .scenes {
   filter: saturate(0.8);
 }
 
-
 :root {
   --ui-bar-bg: rgba(30, 30, 34, 0.65);
 }
@@ -193,5 +192,4 @@ body:not(.mobile) #sceneList .scenes {
 #sceneList {
   background: rgba(30, 30, 34, 0.55); /* 少し薄め */
 }
-
 
